@@ -1,0 +1,5 @@
+import requests
+
+def get_crypto_prices():
+    url = "https://api.coingecko.com/api/v3/simple/price"
+    params = {
